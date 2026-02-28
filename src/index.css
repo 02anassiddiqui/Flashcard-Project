@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body{
+       background: linear-gradient(135deg, #c8d9ff, #bca7ff, #a979ff);
+    min-height: 100vh;
+}
